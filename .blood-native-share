@@ -1,1 +1,6 @@
+.nojekyll
+app.wasm
+icon.png
+index.html
+runtime.js
 .blood-native-share
